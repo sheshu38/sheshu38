@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi 👋, I'm Sheshu!
 
-<!--
-**sheshu38/sheshu38** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Graduate | 2026
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer | Graduate Engineer Trainee
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Technical Skills
+
+- Java
+- Python
+- SQL
+- Artificial Intelligence & Machine Learning
+- Natural Language Processing (NLP)
+
+🎯 Academic Project
+
+Cloud-Enabled AI Framework for Real-Time AI-Driven Dual-Target Decision Support System in Emergency Medical Services
+
+🌱 Currently Learning
+
+- Data Structures and Algorithms
+- Java Programming
+- Python Development
+- SQL
+
+💼 Career Goal
+
+Seeking entry-level opportunities to apply my technical knowledge and contribute to real-world software development projects.
+
+🔗 Connect With Me
+
+- GitHub: https://github.com/sheshu38
+- LinkedIn: www.linkedin.com/in/ragiri-sheshu
